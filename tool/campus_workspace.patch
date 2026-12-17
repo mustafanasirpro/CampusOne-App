@@ -1,0 +1,130 @@
+diff --git a/src/auth/ProtectedRoute.tsx b/src/auth/ProtectedRoute.tsx
+index 3648ac0..837014a 100644
+--- a/src/auth/ProtectedRoute.tsx
++++ b/src/auth/ProtectedRoute.tsx
+@@ -33,8 +33,12 @@ export function ProtectedRoute() {
+ 
+ export function GuestRoute() {
+   const { isAuthenticated } = useAuth();
++  const location = useLocation();
++  const from = (location.state as { from?: unknown } | null)?.from;
++  const destination = typeof from === "string" && from.startsWith("/") &&
++    !from.startsWith("//") && !from.includes("\\") ? from : paths.dashboard;
+   return isAuthenticated ? (
+-    <Navigate replace to={paths.dashboard} />
++    <Navigate replace to={destination} />
+   ) : (
+     <Outlet />
+   );
+diff --git a/src/components/layout/CampusOneLogo.tsx b/src/components/layout/CampusOneLogo.tsx
+index 9509d4d..d6266a5 100644
+--- a/src/components/layout/CampusOneLogo.tsx
++++ b/src/components/layout/CampusOneLogo.tsx
+@@ -13,7 +13,7 @@ export interface CampusOneLogoProps {
+ export function CampusOneMark({ className }: { className?: string }) {
+   return (
+     <img
+-      src="/brand/mark.png"
++      src={`${import.meta.env.BASE_URL}brand/mark.png`}
+       alt=""
+       aria-hidden
+       className={cn("w-auto object-contain", className)}
+@@ -37,7 +37,7 @@ export function CampusOneLogo({
+       <CampusOneMark className="h-9 shrink-0 sm:h-10" />
+       {!compact ? (
+         <img
+-          src="/brand/wordmark.png"
++          src={`${import.meta.env.BASE_URL}brand/wordmark.png`}
+           alt=""
+           aria-hidden
+           className="h-[22px] w-auto object-contain sm:h-6"
+diff --git a/src/features/classTimetable/timetableStore.ts b/src/features/classTimetable/timetableStore.ts
+index e212724..8c8004a 100644
+--- a/src/features/classTimetable/timetableStore.ts
++++ b/src/features/classTimetable/timetableStore.ts
+@@ -12,7 +12,7 @@ import type { TimetableData } from "./types";
+ 
+ const OVERRIDE_KEY = "campusone.classTimetable.override";
+ const SECTION_KEY = "campusone.classTimetable.section";
+-const SEED_URL = "/timetables/fa26.json";
++const SEED_URL = `${import.meta.env.BASE_URL}timetables/fa26.json`;
+ 
+ function safeGet(key: string): string | null {
+   try {
+diff --git a/src/pages/NoteDetailPage.tsx b/src/pages/NoteDetailPage.tsx
+index a71f288..aa72a0b 100644
+--- a/src/pages/NoteDetailPage.tsx
++++ b/src/pages/NoteDetailPage.tsx
+@@ -51,6 +51,7 @@ function actionErrorMessage(error: unknown) {
+ }
+ 
+ export function NoteDetailPage() {
++  const [embeddedPdf, setEmbeddedPdf] = useState<string | null>(null);
+   const { noteId } = useParams<{ noteId: string }>();
+   const navigate = useNavigate();
+   const { showToast } = useToast();
+@@ -164,7 +165,22 @@ export function NoteDetailPage() {
+         message: "Opening the uploaded study resource.",
+         variant: "success",
+       });
+-      window.location.assign(response.downloadUrl);
++      if (import.meta.env.VITE_CAMPUSONE_EMBEDDED === "true") {
++        const url = new URL(response.downloadUrl);
++        if (url.protocol !== "https:" || url.username || url.password) {
++          throw new Error("The file link is invalid.");
++        }
++        const native = (window as Window & {
++          CampusOnePdf?: { postMessage: (value: string) => void };
++        }).CampusOnePdf;
++        if (native) {
++          native.postMessage(JSON.stringify({ url: url.href, name: note.file.originalFilename }));
++        } else {
++          setEmbeddedPdf(url.href);
++        }
++      } else {
++        window.location.assign(response.downloadUrl);
++      }
+     } catch (requestError) {
+       setActionError(actionErrorMessage(requestError));
+     } finally {
+@@ -220,6 +236,16 @@ export function NoteDetailPage() {
+ 
+   return (
+     <div className="grid gap-6 pb-8">
++      {embeddedPdf ? (
++        <div className="fixed inset-0 z-50 flex flex-col bg-white" role="dialog" aria-modal="true" aria-label="Study PDF">
++          <div className="flex items-center justify-between gap-3 border-b p-3">
++            <FileText className="size-5 shrink-0" />
++            <span className="flex-1 truncate">{note.file.originalFilename}</span>
++            <Button variant="outline" onClick={() => setEmbeddedPdf(null)}>Close</Button>
++          </div>
++          <iframe title="Study PDF" src={embeddedPdf} className="min-h-0 w-full flex-1" />
++        </div>
++      ) : null}
+       <div className="flex flex-wrap items-center justify-between gap-3">
+         <Link
+           className="inline-flex items-center gap-2 text-sm font-semibold text-slate-600 transition hover:text-brand-700"
+diff --git a/src/routes/router.tsx b/src/routes/router.tsx
+index cbc2342..41ab155 100644
+--- a/src/routes/router.tsx
++++ b/src/routes/router.tsx
+@@ -1,5 +1,5 @@
+ import { lazy, Suspense, type ReactNode } from "react";
+-import { Navigate, createBrowserRouter } from "react-router-dom";
++import { Navigate, createBrowserRouter, createHashRouter } from "react-router-dom";
+ 
+ import { GuestRoute, ProtectedRoute } from "@/auth/ProtectedRoute";
+ import { PageLoadingState } from "@/components/common";
+@@ -223,7 +223,11 @@ function lazyRoute(element: ReactNode, path: string) {
+   );
+ }
+ 
+-export const router = createBrowserRouter([
++const createRouter = import.meta.env.VITE_CAMPUSONE_EMBEDDED === "true"
++  ? createHashRouter
++  : createBrowserRouter;
++
++export const router = createRouter([
+   {
+     // Standalone offline tutor — no auth, no backend (local Ollama only).
+     path: paths.tutorStandalone,

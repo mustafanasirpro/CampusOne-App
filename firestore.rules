@@ -1,0 +1,25 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    match /users/{uid}/timetable/{slot} {
+      function ownsTimetable() {
+        return request.auth != null && request.auth.uid == uid;
+      }
+
+      allow read, delete: if ownsTimetable();
+      allow create: if ownsTimetable()
+        && request.resource.data.keys().hasAll(['subject', 'day', 'time', 'room', 'created_at'])
+        && request.resource.data.keys().hasOnly(['subject', 'day', 'time', 'room', 'created_at'])
+        && request.resource.data.subject is string
+        && request.resource.data.subject.size() > 0
+        && request.resource.data.subject.size() <= 200
+        && request.resource.data.day in ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday', 'Sunday']
+        && request.resource.data.time is string
+        && request.resource.data.time.size() > 0
+        && request.resource.data.time.size() <= 80
+        && request.resource.data.room is string
+        && request.resource.data.room.size() <= 200
+        && request.resource.data.created_at == request.time;
+    }
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "11620717440",
+    "project_id": "campusone-ea6a4",
+    "storage_bucket": "campusone-ea6a4.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:11620717440:android:e969b7142bcebb725fe765",
+        "android_client_info": {
+          "package_name": "com.example.campusone_simple"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCeLCHwaPttVD72zgjVBKTYjASzf4jPess"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

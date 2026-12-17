@@ -1,0 +1,28 @@
+CampusOne 5.2.1     Flutter 3.47.5 / Dart 3.13.4
+
+ZIP ko pehle poora extract karein. Android Studio mein woh CampusOne
+folder kholein jismein pubspec.yaml hai. Purana build folder copy na karein.
+Agar apna Firebase config banaya hai to uski copy alag sambhaal kar rakhein.
+
+Android Studio ke Terminal mein:
+  flutter pub get
+  flutter devices
+
+Ab upar Android phone select karein aur Run dabayein.
+Agar multiple devices hain to terminal mein flutter run -d DEVICE_ID
+likhein. DEVICE_ID ki jagah flutter devices se apne phone ki ID dein.
+
+Microsoft Edge ke liye:
+  flutter build web
+  dart run tool/serve_campusone.dart
+
+Edge mein http://127.0.0.1:3000/ kholein. Terminal chalne dein.
+Windows desktop target ko select karne ki zaroorat nahi hai.
+
+Agar terminal aur editor mein Flutter versions alag hon to PowerShell
+mein (Get-Command flutter).Source aur flutter --version check karein.
+Android Studio > Settings > Languages & Frameworks > Flutter mein
+wahi Flutter SDK root select karein (bin folder ke upar wala folder).
+
+Try working demo se local records dekh sakte hain. Firebase aur
+shared services ki details README.md mein hain.

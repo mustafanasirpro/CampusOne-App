@@ -1,0 +1,588 @@
+[
+  {
+    "name": "Object-Oriented Programming (OOP)",
+    "projects": [
+      {
+        "title": "Spring PetClinic",
+        "description": "Trace how owners, pets and clinic visits are modeled as Java objects in a working web application.",
+        "repository": "spring-projects/spring-petclinic",
+        "documentation": "README.md"
+      },
+      {
+        "title": "Java Design Patterns",
+        "description": "Run Java examples of patterns such as Strategy, Observer and Factory, then compare when each is useful.",
+        "repository": "iluwatar/java-design-patterns",
+        "documentation": "README.md"
+      },
+      {
+        "title": "Chesslib",
+        "description": "Explore how a Java chess library represents boards, pieces and legal moves.",
+        "repository": "bhlangonijr/chesslib",
+        "documentation": "README.md"
+      },
+      {
+        "title": "Super Jumper",
+        "description": "Follow the Java classes for player movement, collision handling and rendering in a small game.",
+        "repository": "libgdx/libgdx-demo-superjumper",
+        "documentation": "README.md"
+      }
+    ]
+  },
+  {
+    "name": "Mobile App Development (MAD)",
+    "projects": [
+      {
+        "title": "Flutter Samples",
+        "description": "Run Flutter sample apps for navigation, forms, state management and adaptive layouts.",
+        "repository": "flutter/samples",
+        "documentation": "README.md"
+      },
+      {
+        "title": "Now in Android",
+        "description": "Study an Android news reader with Kotlin, Jetpack Compose and modular architecture.",
+        "repository": "android/nowinandroid",
+        "documentation": "README.md"
+      },
+      {
+        "title": "Backyard Birds",
+        "description": "Explore a SwiftUI bird-watching app with SwiftData and platform-specific layouts.",
+        "repository": "apple/sample-backyard-birds",
+        "documentation": "README.md"
+      },
+      {
+        "title": "Expo Examples",
+        "description": "Build React Native demos for device APIs, routing and cross-platform user interfaces.",
+        "repository": "expo/examples",
+        "documentation": "README.md"
+      }
+    ]
+  },
+  {
+    "name": "Python Programming",
+    "projects": [
+      {
+        "title": "Small Python Projects",
+        "description": "Pick a short runnable Python program and practice extending it with an extra feature.",
+        "repository": "asweigart/the-big-book-of-small-python-projects",
+        "documentation": "README.md"
+      }
+    ]
+  },
+  {
+    "name": "Web Development",
+    "projects": [
+      {
+        "title": "RealWorld Vue App",
+        "description": "Explore a Vue publishing app with articles, profiles and authentication.",
+        "repository": "realworld-apps/vue-realworld-example-app",
+        "documentation": "README.md"
+      }
+    ]
+  },
+  {
+    "name": "Data Structures and Algorithms",
+    "projects": [
+      {
+        "title": "Algorithms in Python",
+        "description": "Trace runnable implementations of sorting, searching, trees and graph algorithms.",
+        "repository": "TheAlgorithms/Python",
+        "documentation": "README.md"
+      }
+    ]
+  },
+  {
+    "name": "Database Systems",
+    "projects": [
+      {
+        "title": "Chinook Music Store Database",
+        "description": "Load a sample music-store database and practice SQL joins, aggregates and reports.",
+        "repository": "lerocha/chinook-database",
+        "documentation": "README.md"
+      }
+    ]
+  },
+  {
+    "name": "Operating Systems",
+    "projects": [
+      {
+        "title": "xv6 for RISC-V",
+        "description": "Study a small Unix-like operating system and follow how processes, memory and system calls work.",
+        "repository": "mit-pdos/xv6-riscv",
+        "documentation": "README"
+      }
+    ]
+  },
+  {
+    "name": "Computer Networks",
+    "projects": [
+      {
+        "title": "Beej’s Network Programming Examples",
+        "description": "Build socket examples and learn how client and server programs communicate over TCP and UDP.",
+        "repository": "beejjorgensen/bgnet",
+        "documentation": "README.md"
+      }
+    ]
+  },
+  {
+    "name": "Software Engineering",
+    "projects": [
+      {
+        "title": "Gitea",
+        "description": "Trace how a real application organizes issue tracking, pull requests, testing and releases.",
+        "repository": "go-gitea/gitea",
+        "documentation": "README.md"
+      }
+    ]
+  },
+  {
+    "name": "Secure Software Development",
+    "projects": [
+      {
+        "title": "OWASP Java Encoder",
+        "description": "Use contextual output encoding in a small Java web app to keep untrusted text out of page markup.",
+        "repository": "OWASP/owasp-java-encoder",
+        "documentation": "README.md"
+      }
+    ]
+  },
+  {
+    "name": "Artificial Intelligence",
+    "projects": [
+      {
+        "title": "AIMA Python",
+        "description": "Run and modify examples of search, planning and constraint satisfaction.",
+        "repository": "aimacode/aima-python",
+        "documentation": "README.md"
+      }
+    ]
+  },
+  {
+    "name": "Machine Learning",
+    "projects": [
+      {
+        "title": "Hands-On Machine Learning",
+        "description": "Work through notebooks for classification, regression and end-to-end model training.",
+        "repository": "ageron/handson-ml3",
+        "documentation": "README.md"
+      }
+    ]
+  },
+  {
+    "name": "Deep Learning",
+    "projects": [
+      {
+        "title": "PyTorch Examples",
+        "description": "Train and inspect small models for image classification, language modeling and related tasks.",
+        "repository": "pytorch/examples",
+        "documentation": "README.md"
+      }
+    ]
+  },
+  {
+    "name": "Computer Vision",
+    "projects": [
+      {
+        "title": "MediaPipe Samples",
+        "description": "Explore projects for hand tracking, image classification and other on-device vision tasks.",
+        "repository": "google-ai-edge/mediapipe-samples",
+        "documentation": "README.md"
+      }
+    ]
+  },
+  {
+    "name": "Natural Language Processing",
+    "projects": [
+      {
+        "title": "Hugging Face NLP Course",
+        "description": "Follow practical notebooks for tokenization, text classification and transformer fine-tuning.",
+        "repository": "huggingface/course",
+        "documentation": "README.md"
+      }
+    ]
+  },
+  {
+    "name": "Data Science",
+    "projects": [
+      {
+        "title": "Data Science from Scratch",
+        "description": "Recreate core data-science methods in Python and follow the logic behind each implementation.",
+        "repository": "joelgrus/data-science-from-scratch",
+        "documentation": "README.md"
+      }
+    ]
+  },
+  {
+    "name": "Data Visualization",
+    "projects": [
+      {
+        "title": "Observable Plot",
+        "description": "Build charts with scales, marks and transforms using a JavaScript visualization library.",
+        "repository": "observablehq/plot",
+        "documentation": "README.md"
+      }
+    ]
+  },
+  {
+    "name": "Data Engineering",
+    "projects": [
+      {
+        "title": "NYC Taxi Data Pipeline",
+        "description": "Use NYC taxi data to practice ingestion, transformation and warehouse workflows.",
+        "repository": "DataTalksClub/data-engineering-zoomcamp",
+        "documentation": "README.md"
+      }
+    ]
+  },
+  {
+    "name": "Big Data and Distributed Computing",
+    "projects": [
+      {
+        "title": "Apache Spark Examples",
+        "description": "Explore distributed batch and streaming examples with partitioned datasets.",
+        "repository": "apache/spark",
+        "documentation": "README.md"
+      }
+    ]
+  },
+  {
+    "name": "Cloud Computing",
+    "projects": [
+      {
+        "title": "Cloud Run Samples",
+        "description": "Study containerized applications that run as managed HTTP services.",
+        "repository": "GoogleCloudPlatform/cloud-run-samples",
+        "documentation": "README.md"
+      }
+    ]
+  },
+  {
+    "name": "DevOps and CI/CD",
+    "projects": [
+      {
+        "title": "GitHub Actions Starter Workflows",
+        "description": "Adapt workflow examples to run builds and automated tests on repository changes.",
+        "repository": "actions/starter-workflows",
+        "documentation": "README.md"
+      }
+    ]
+  },
+  {
+    "name": "Containerization",
+    "projects": [
+      {
+        "title": "Docker Example Apps",
+        "description": "Run sample multi-container applications and trace how their services work together.",
+        "repository": "docker/awesome-compose",
+        "documentation": "README.md"
+      }
+    ]
+  },
+  {
+    "name": "Kubernetes",
+    "projects": [
+      {
+        "title": "Kubernetes Guestbook Examples",
+        "description": "Deploy the guestbook example and inspect the services that connect its components.",
+        "repository": "kubernetes/examples",
+        "documentation": "README.md"
+      }
+    ]
+  },
+  {
+    "name": "Distributed Systems",
+    "projects": [
+      {
+        "title": "etcd",
+        "description": "Explore a distributed key-value store, replicated data and cluster coordination.",
+        "repository": "etcd-io/etcd",
+        "documentation": "README.md"
+      }
+    ]
+  },
+  {
+    "name": "Microservices",
+    "projects": [
+      {
+        "title": "Online Boutique",
+        "description": "Trace calls between independent services in a sample online store.",
+        "repository": "GoogleCloudPlatform/microservices-demo",
+        "documentation": "README.md"
+      }
+    ]
+  },
+  {
+    "name": "API Development",
+    "projects": [
+      {
+        "title": "FastAPI Full-Stack Template",
+        "description": "Explore a working API and frontend with typed requests, authentication and a database.",
+        "repository": "fastapi/full-stack-fastapi-template",
+        "documentation": "README.md"
+      }
+    ]
+  },
+  {
+    "name": "Frontend Engineering",
+    "projects": [
+      {
+        "title": "Svelte RealWorld App",
+        "description": "Read a SvelteKit application that implements sign-in, articles, comments and profiles.",
+        "repository": "sveltejs/realworld",
+        "documentation": "README.md"
+      }
+    ]
+  },
+  {
+    "name": "Backend Engineering",
+    "projects": [
+      {
+        "title": "Node.js Express RealWorld App",
+        "description": "Trace routes, data models and authentication in an Express backend.",
+        "repository": "gothinkster/node-express-realworld-example-app",
+        "documentation": "README.md"
+      }
+    ]
+  },
+  {
+    "name": "Software Testing",
+    "projects": [
+      {
+        "title": "Playwright TodoMVC Demo",
+        "description": "Use the TodoMVC demo tests to practice browser automation and reliable assertions.",
+        "repository": "microsoft/playwright",
+        "documentation": "README.md"
+      }
+    ]
+  },
+  {
+    "name": "Human–Computer Interaction",
+    "projects": [
+      {
+        "title": "Material Design Catalog",
+        "description": "Study interactive Android components, state feedback and patterns for accessible controls.",
+        "repository": "material-components/material-components-android",
+        "documentation": "README.md"
+      }
+    ]
+  },
+  {
+    "name": "Computer Graphics",
+    "projects": [
+      {
+        "title": "TinyRenderer",
+        "description": "Build a small software rasterizer and follow the pipeline from vertices to pixels.",
+        "repository": "ssloy/tinyrenderer",
+        "documentation": "README.md"
+      }
+    ]
+  },
+  {
+    "name": "Game Development",
+    "projects": [
+      {
+        "title": "Godot Demo Projects",
+        "description": "Explore complete Godot scenes for 2D, 3D, animation and game controls.",
+        "repository": "godotengine/godot-demo-projects",
+        "documentation": "README.md"
+      }
+    ]
+  },
+  {
+    "name": "Compilers and Language Design",
+    "projects": [
+      {
+        "title": "Crafting Interpreters",
+        "description": "Follow the scanner, parser and runtime for the Lox programming language.",
+        "repository": "munificent/craftinginterpreters",
+        "documentation": "README.md"
+      }
+    ]
+  },
+  {
+    "name": "Theory of Computation",
+    "projects": [
+      {
+        "title": "Automata Library",
+        "description": "Create and simulate finite automata, pushdown automata and Turing machines in Python.",
+        "repository": "caleb531/automata",
+        "documentation": "README.md"
+      }
+    ]
+  },
+  {
+    "name": "Computer Architecture",
+    "projects": [
+      {
+        "title": "Ripes CPU Simulator",
+        "description": "Visualize how a RISC-V processor runs instructions through its pipeline and memory hierarchy.",
+        "repository": "mortbopet/Ripes",
+        "documentation": "README.md"
+      }
+    ]
+  },
+  {
+    "name": "Digital Logic Design",
+    "projects": [
+      {
+        "title": "Logisim Evolution",
+        "description": "Draw and simulate combinational and sequential digital circuits.",
+        "repository": "logisim-evolution/logisim-evolution",
+        "documentation": "README.md"
+      }
+    ]
+  },
+  {
+    "name": "Embedded Systems",
+    "projects": [
+      {
+        "title": "Raspberry Pi Pico Examples",
+        "description": "Run small C/C++ examples for GPIO, interrupts, timers and peripherals.",
+        "repository": "raspberrypi/pico-examples",
+        "documentation": "README.md"
+      }
+    ]
+  },
+  {
+    "name": "Internet of Things",
+    "projects": [
+      {
+        "title": "ESP RainMaker",
+        "description": "Explore firmware examples that connect ESP devices to a mobile-managed IoT service.",
+        "repository": "espressif/esp-rainmaker",
+        "documentation": "README.md"
+      }
+    ]
+  },
+  {
+    "name": "Robotics",
+    "projects": [
+      {
+        "title": "PythonRobotics",
+        "description": "Visualize mapping, path planning and robot motion algorithms in Python.",
+        "repository": "AtsushiSakai/PythonRobotics",
+        "documentation": "README.md"
+      }
+    ]
+  },
+  {
+    "name": "Signals and Systems",
+    "projects": [
+      {
+        "title": "SciPy Cookbook",
+        "description": "Explore worked scientific-computing recipes, including Fourier analysis and signal processing.",
+        "repository": "scipy/scipy-cookbook",
+        "documentation": "README.md"
+      }
+    ]
+  },
+  {
+    "name": "Image Processing",
+    "projects": [
+      {
+        "title": "scikit-image",
+        "description": "Study examples of filtering, segmentation, feature detection and image measurement.",
+        "repository": "scikit-image/scikit-image",
+        "documentation": "README.md"
+      }
+    ]
+  },
+  {
+    "name": "Geographic Information Systems",
+    "projects": [
+      {
+        "title": "Leaflet",
+        "description": "Build an interactive web map with markers, layers and map controls.",
+        "repository": "Leaflet/Leaflet",
+        "documentation": "README.md"
+      }
+    ]
+  },
+  {
+    "name": "Bioinformatics",
+    "projects": [
+      {
+        "title": "Biopython Sequence Analysis",
+        "description": "Read and analyze biological sequence files with tested Python examples for parsing, alignment and annotation.",
+        "repository": "biopython/biopython",
+        "documentation": "README.rst"
+      }
+    ]
+  },
+  {
+    "name": "Statistics and Probability",
+    "projects": [
+      {
+        "title": "OpenIntro Statistics Datasets",
+        "description": "Use datasets and examples to practice inference, regression and probability concepts.",
+        "repository": "OpenIntroStat/openintro",
+        "documentation": "README.md"
+      }
+    ]
+  },
+  {
+    "name": "Numerical Methods",
+    "projects": [
+      {
+        "title": "Scientific Computing with Python",
+        "description": "Explore NumPy-backed numerical computation, matrix operations and scientific Python notebooks.",
+        "repository": "jakevdp/PythonDataScienceHandbook",
+        "documentation": "README.md"
+      }
+    ]
+  },
+  {
+    "name": "Operations Research",
+    "projects": [
+      {
+        "title": "OR-Tools",
+        "description": "Solve routes, assignment problems and schedules using optimization examples.",
+        "repository": "google/or-tools",
+        "documentation": "README.md"
+      }
+    ]
+  },
+  {
+    "name": "Recommender Systems",
+    "projects": [
+      {
+        "title": "Microsoft Recommenders",
+        "description": "Run notebooks for collaborative filtering, ranking and recommender evaluation.",
+        "repository": "recommenders-team/recommenders",
+        "documentation": "README.md"
+      }
+    ]
+  },
+  {
+    "name": "Information Retrieval",
+    "projects": [
+      {
+        "title": "Pyserini",
+        "description": "Build a small searchable index and compare retrieval and ranking approaches.",
+        "repository": "castorini/pyserini",
+        "documentation": "README.md"
+      }
+    ]
+  },
+  {
+    "name": "Web Accessibility",
+    "projects": [
+      {
+        "title": "Accessibility Insights for Web",
+        "description": "Study an accessibility testing tool for web content and its user-facing checks.",
+        "repository": "microsoft/accessibility-insights-web",
+        "documentation": "README.md"
+      }
+    ]
+  },
+  {
+    "name": "Financial Computing",
+    "projects": [
+      {
+        "title": "QuantEcon Python Lectures",
+        "description": "Explore runnable notebooks on computational economics, simulations and financial models.",
+        "repository": "QuantEcon/lecture-python.myst",
+        "documentation": "README.md"
+      }
+    ]
+  }
+]

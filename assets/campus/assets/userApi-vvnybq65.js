@@ -1,0 +1,1 @@
+import{C as e}from"./index-abTy0VTl.js";function t(t){return e(`/users/me`,{signal:t})}var n=t;function r(t){return e(`/users/me`,{body:JSON.stringify(t),method:`PATCH`})}function i(t){return e(`/users/me/skills`,{body:JSON.stringify({skills:t}),method:`PUT`})}export{r as i,n,i as r,t};
